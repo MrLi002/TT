@@ -1,0 +1,3 @@
+extends: native_vfi.yaml
+experiment: {name: native_tracker_dot_no_teacher}
+training: {flow_weight_target: 0.0}

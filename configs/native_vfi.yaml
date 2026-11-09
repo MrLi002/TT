@@ -1,0 +1,21 @@
+extends: v2.yaml
+experiment:
+  name: native_tracker_dot_cross_proxy
+tracker:
+  backend: native
+  checkpoint: runs/native_tracker/tracker_weights.pth
+  allow_random_init: false
+  event_representation: voxel_bins
+  channels: 5
+  feature_dim: 64
+  hidden_dim: 192
+  heads: 4
+  depth: 4
+  patch_radius: 1
+  corr_dim: 32
+  window_len: 10
+  iterations: 5
+  freeze: true
+  bins: 128
+  voxel_normalize: false
+  input_domain: time_voxel_finetuned

@@ -1,0 +1,4 @@
+extends: v2.yaml
+experiment: {name: bsergb_fixed_bins_cross_proxy}
+refiner: {corr_impl: local_torch}
+training: {target_pair_gap_frames: 1}

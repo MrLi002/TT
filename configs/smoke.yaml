@@ -1,0 +1,45 @@
+extends: v2.yaml
+experiment:
+  name: fixed_bins_synthetic_smoke
+  seed: 3
+tracker:
+  backend: native
+  checkpoint: null
+  allow_random_init: true
+  event_representation: voxel_bins
+  channels: 5
+  feature_dim: 32
+  hidden_dim: 64
+  heads: 4
+  depth: 1
+  patch_radius: 1
+  corr_dim: 8
+  window_len: 10
+  iterations: 1
+  bins: 12
+  voxel_normalize: false
+refiner:
+  checkpoint: null
+  allow_random_init: true
+  num_iter: 1
+  corr_impl: local_torch
+  corr_chunk: 128
+sars:
+  target_area_px: 512
+  min_component_area: 1
+synthesis:
+  base_channels: 8
+teacher:
+  checkpoint: null
+  allow_random_init: true
+  iterations: 1
+training:
+  steps: 2
+  crop_hw:
+  - 64
+  - 64
+  flow_weight_target: 0.0
+  hflip_probability: 0.0
+  log_every: 1
+  save_every: 1
+  diagnostics_every: 2

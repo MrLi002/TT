@@ -1,0 +1,11 @@
+extends: v2.yaml
+experiment:
+  name: etap_time_voxel_adaptation
+tracker:
+  freeze: false
+  checkpoint: checkpoints/ETAP_v1_cvpr25.pth
+  input_domain: mixed_density_pretrained_initialization
+training:
+  steps: 15000
+  lr: 0.0005
+  visibility_weight: 1.0

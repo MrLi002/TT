@@ -1,0 +1,3 @@
+extends: v2.yaml
+experiment: {name: cross_proxy_no_teacher}
+training: {flow_weight_target: 0.0}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "timetracker-v2-reproduction"
+version = "0.3.0"
+description = "Independent implementation of the TimeTracker v2 reproduction guide"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "numpy>=1.24", "PyYAML>=6", "Pillow>=9", "opencv-python-headless>=4.8", "scikit-image>=0.21", "scipy>=1.10", "h5py>=3.8", "einops>=0.7", "tqdm>=4.65"]
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+[project.scripts]
+tt-train = "tt.cli:train"
+tt-eval = "tt.cli:evaluate"
+tt-infer = "tt.cli:infer"
+[tool.setuptools.packages.find]
+include = ["tt*"]
+[tool.setuptools.package-data]
+"tt.vendor.dot" = ["configs/*.json", "LICENSE"]
+"tt.vendor.dot.raft_utils" = ["LICENSE"]
+"tt.vendor.etap" = ["LICENSE"]
+"tt.vendor.raft" = ["LICENSE"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

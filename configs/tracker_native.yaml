@@ -1,0 +1,17 @@
+extends: smoke.yaml
+experiment:
+  name: native_tracker_from_scratch
+tracker:
+  freeze: false
+  feature_dim: 64
+  hidden_dim: 192
+  depth: 4
+  corr_dim: 32
+  iterations: 5
+  bins: 128
+training:
+  steps: 200000
+  lr: 0.0005
+  visibility_weight: 1.0
+  save_every: 1000
+  log_every: 10

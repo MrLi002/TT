@@ -1,0 +1,216 @@
+{
+  "source": "Primary upstream GitHub files; licenses retained",
+  "repositories": [
+    {
+      "repository": "tub-rip/ETAP",
+      "tree_sha": "2492f7d170ee40bb1f0330a291a2be3998fa0413"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "tree_sha": "8c6ef1e1521eff9df8c7030f10adc57a4cddee13"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "tree_sha": "2888e15a51fa41140771d3f498ed8023cff098d1"
+    }
+  ],
+  "files": [
+    {
+      "repository": "tub-rip/ETAP",
+      "upstream_path": "LICENSE",
+      "upstream_blob_sha": "c0246d106dd5583da38731f377a962742b3d7b80",
+      "local_path": "tt/vendor/etap/LICENSE",
+      "local_sha256": "a4f603da7661e391422ae69f49cdd7524ce76a07ce8f7d317f787e399adf5b1e"
+    },
+    {
+      "repository": "tub-rip/ETAP",
+      "upstream_path": "src/model/etap/core/__init__.py",
+      "upstream_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "local_path": "tt/vendor/etap/core/__init__.py",
+      "local_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "repository": "tub-rip/ETAP",
+      "upstream_path": "src/model/etap/core/cotracker/__init__.py",
+      "upstream_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "local_path": "tt/vendor/etap/core/cotracker/__init__.py",
+      "local_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "repository": "tub-rip/ETAP",
+      "upstream_path": "src/model/etap/core/cotracker/blocks.py",
+      "upstream_blob_sha": "18694f0c9c1e3d90fc8fd74e86b16316456faa3a",
+      "local_path": "tt/vendor/etap/core/cotracker/blocks.py",
+      "local_sha256": "37ba359408e24f89ee0c90c04425fd12f40fa7c17e8a329d1a096d3d099f7720"
+    },
+    {
+      "repository": "tub-rip/ETAP",
+      "upstream_path": "src/model/etap/core/embeddings.py",
+      "upstream_blob_sha": "ef936fdc23ecfb2cb8ab4e5d42dec3c97da8529a",
+      "local_path": "tt/vendor/etap/core/embeddings.py",
+      "local_sha256": "a8c3253786b89bf5bdbe12108c6fb5379ec35e2c4855dcd4dd75cc27ebc08c26"
+    },
+    {
+      "repository": "tub-rip/ETAP",
+      "upstream_path": "src/model/etap/core/model_utils.py",
+      "upstream_blob_sha": "443c696df4eb789fab95510cc1038b11af273a7e",
+      "local_path": "tt/vendor/etap/core/model_utils.py",
+      "local_sha256": "0c83925dc15aa7670b88fec28685fc3dc9072d99db560ab5db4ae86b25bfb433"
+    },
+    {
+      "repository": "tub-rip/ETAP",
+      "upstream_path": "src/model/etap/model.py",
+      "upstream_blob_sha": "5d0fb3399e972bb0af00eed118cf7667bcf53833",
+      "local_path": "tt/vendor/etap/model.py",
+      "local_sha256": "bfcabef080b9b07a8de05637b23b577334ceba7317873e9c77a414745a39d87e"
+    },
+    {
+      "repository": "tub-rip/ETAP",
+      "upstream_path": "src/representations/event_stack.py",
+      "upstream_blob_sha": "e68a9fb4c0921a99cd37ed9fcc848651f11995e1",
+      "local_path": "tt/vendor/etap/event_stack.py",
+      "local_sha256": "7a3c1b789266ed5288fdba885c6c647a6b2ea4949e91d25586fdc5898ca932f6"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "LICENSE",
+      "upstream_blob_sha": "9a3c49961f7e9fac225f844e01ffe211d0f79e5b",
+      "local_path": "tt/vendor/dot/LICENSE",
+      "local_sha256": "3717943f56e307b3efcc8f3e4d2042b9969e3d7e4d90874ef864b659c766049a"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "configs/raft_patch_4_alpha.json",
+      "upstream_blob_sha": "13706299bc40b4b73b4c9fc93690bc8cf1fa488e",
+      "local_path": "tt/vendor/dot/configs/raft_patch_4_alpha.json",
+      "local_sha256": "0f1462f03afb848c01b8aba63beb8f40080388708db305f7d2d09f1f3165e41f"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "dot/models/shelf/raft.py",
+      "upstream_blob_sha": "1e0cc172bf29bf77b6e0885f702a3efbebcda983",
+      "local_path": "tt/vendor/dot/raft.py",
+      "local_sha256": "e182244346cd9c5659f3beee7cfa5a457cf57c6e8f71ec7f7b016ac5ef1141b6"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "dot/models/shelf/raft_utils/LICENSE",
+      "upstream_blob_sha": "ed13d8404f0f1315ee323b2c8d1b2d8f77b5c82f",
+      "local_path": "tt/vendor/dot/raft_utils/LICENSE",
+      "local_sha256": "368ea239d1315c5c5f62c40b992219397364bbdc53ec9b2ccc04e4ff16e70388"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "dot/models/shelf/raft_utils/__init__.py",
+      "upstream_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "local_path": "tt/vendor/dot/raft_utils/__init__.py",
+      "local_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "dot/models/shelf/raft_utils/corr.py",
+      "upstream_blob_sha": "a6274f944cb12aab899476055ea286deb1e47e98",
+      "local_path": "tt/vendor/dot/raft_utils/corr.py",
+      "local_sha256": "b5ca4bcce17fd1da8196fc59442c4367951c97731c213b7d0d4bcd6e73e75b60"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "dot/models/shelf/raft_utils/extractor.py",
+      "upstream_blob_sha": "dc4a0767c8b64244110597c1a9bd1e0c530d4a3c",
+      "local_path": "tt/vendor/dot/raft_utils/extractor.py",
+      "local_sha256": "8299200a17e6edbf92c87325e858bf5eaf2a1b875c70fd6e017622e54dda1bee"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "dot/models/shelf/raft_utils/update.py",
+      "upstream_blob_sha": "978c21323649fe0352158fea8556284e84192a2d",
+      "local_path": "tt/vendor/dot/raft_utils/update.py",
+      "local_sha256": "6e726595b5d10430b9a4a3513bb7a16c247b4a1bdcdc69cd5a42efd65c6ded63"
+    },
+    {
+      "repository": "16lemoing/dot",
+      "upstream_path": "dot/models/shelf/raft_utils/utils.py",
+      "upstream_blob_sha": "7abf97fe59767d3587233d004551f3cce20af45c",
+      "local_path": "tt/vendor/dot/raft_utils/utils.py",
+      "local_sha256": "9ef112aa7dad2684b9894b49c95bf77fbb200919b8425df7d845d61b5aeb2a48"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "LICENSE",
+      "upstream_blob_sha": "ed13d8404f0f1315ee323b2c8d1b2d8f77b5c82f",
+      "local_path": "tt/vendor/raft/LICENSE",
+      "local_sha256": "368ea239d1315c5c5f62c40b992219397364bbdc53ec9b2ccc04e4ff16e70388"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "core/corr.py",
+      "upstream_blob_sha": "0ab821623243280e53ed211558d4b7c6f45f530a",
+      "local_path": "tt/vendor/raft/corr.py",
+      "local_sha256": "0232445f25cf0eca6fbe11cd4c908523de5bcfb3a92ffb6514733415ef7b378f"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "core/extractor.py",
+      "upstream_blob_sha": "9a9c759d1243d4694e8656c2f6f8a37e53edd009",
+      "local_path": "tt/vendor/raft/extractor.py",
+      "local_sha256": "8e8c2f8d607bd04be1e8cd5addb33df791f8ed33b4693e37a12432c22a97a28b"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "core/raft.py",
+      "upstream_blob_sha": "652b81a33fb1393cfb58861f14076a53be3a9d5f",
+      "local_path": "tt/vendor/raft/raft.py",
+      "local_sha256": "e6907c6c97be75e7f9d5b853c8178af0b217594050cf62c1d07b1637fab10e3b"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "core/update.py",
+      "upstream_blob_sha": "f940497f9b5eb1c12091574fe9a0223a1b196d50",
+      "local_path": "tt/vendor/raft/update.py",
+      "local_sha256": "711ee83f9b2a31ab229d88ed7da1aef362c64c15ae079b8a0aa38b1f5f65d7dd"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "core/utils/utils.py",
+      "upstream_blob_sha": "741ccfe4d0d778c3199c586d368edc2882d4fff8",
+      "local_path": "tt/vendor/raft/utils/utils.py",
+      "local_sha256": "3e441dbdab8904bc6b28f3420fd76d6ce619a7742e923e7a8430a12a628efdf3"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "alt_cuda_corr/correlation.cpp",
+      "upstream_blob_sha": "b01584d19edb99e7feec5f2e4c51169a1ed208db",
+      "local_path": "extensions/alt_cuda_corr/correlation.cpp",
+      "local_sha256": "eba1e5b9523ab535df88cb0cb1aaf0b9cac02224456cf6cdafbda72d4e2c7de6"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "alt_cuda_corr/correlation_kernel.cu",
+      "upstream_blob_sha": "e9719f2406c304fad8cb004e934cef524a7757a3",
+      "local_path": "extensions/alt_cuda_corr/correlation_kernel.cu",
+      "local_sha256": "50ce3a6d11debc4317e27b6ad1e10f4236e68d7608131e73d1e6f36b97d12da8"
+    },
+    {
+      "repository": "princeton-vl/RAFT",
+      "upstream_path": "alt_cuda_corr/setup.py",
+      "upstream_blob_sha": "c0207ff285ffac4c8146c79d154f12416dbef48c",
+      "local_path": "extensions/alt_cuda_corr/setup.py",
+      "local_sha256": "68bcab571dbf6266654e09cc63fb90b99f9ec12112c80f0efc38e528ffe51629"
+    }
+  ],
+  "changes": "Only RAFT import namespace rewritten; added package init files and normalized newlines. Integration algorithms are separate original modules.",
+  "algorithm_references": [
+    {
+      "repository": "uzh-rpg/rpg_timelens",
+      "path": "timelens/common/event.py",
+      "blob_sha": "70f0500952abe7eb9860a63d94df7a02d4ded040",
+      "source_bundled": false
+    },
+    {
+      "repository": "uzh-rpg/rpg_timelens",
+      "path": "timelens/common/representation.py",
+      "blob_sha": "50f558a2506a7c9d5af53d352850512341345c33",
+      "source_bundled": false
+    }
+  ]
+}

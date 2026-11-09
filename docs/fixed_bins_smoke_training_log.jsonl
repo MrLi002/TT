@@ -1,0 +1,3 @@
+{"step": 1, "epoch": 0, "lr": 7.525e-05, "flow_weight": 0.0, "grad_norm": 1.689790964126587, "rec": 0.21566106379032135, "flow": 0.0, "flow_valid": 0.0}
+{"step": 2, "epoch": 1, "lr": 2.5750000000000013e-05, "flow_weight": 0.0, "grad_norm": 0.4492678642272949, "rec": 0.18800854682922363, "flow": 0.0, "flow_valid": 0.0}
+{"step": 3, "epoch": 2, "lr": 1e-06, "flow_weight": 0.0, "grad_norm": 0.9702610373497009, "rec": 0.1916879117488861, "flow": 0.0, "flow_valid": 0.0}

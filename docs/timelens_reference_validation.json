@@ -1,0 +1,37 @@
+{
+  "source": "uzh-rpg/rpg_timelens/timelens/common/representation.py",
+  "blob_sha": "50f558a2506a7c9d5af53d352850512341345c33",
+  "comparisons": [
+    {
+      "bins": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "bins": 2,
+      "max_abs_error": 0.0
+    },
+    {
+      "bins": 5,
+      "max_abs_error": 0.0
+    },
+    {
+      "bins": 16,
+      "max_abs_error": 0.0
+    },
+    {
+      "bins": 32,
+      "max_abs_error": 0.0
+    },
+    {
+      "bins": 128,
+      "max_abs_error": 0.0
+    }
+  ],
+  "reference_source_bundled": false,
+  "reader_comparison": {
+    "source": "timelens/common/event.py",
+    "blob_sha": "70f0500952abe7eb9860a63d94df7a02d4ded040",
+    "max_abs_error": 0.0,
+    "fields": "x,y,t,p; Nx1; zero_one -> signed; seconds"
+  }
+}

@@ -1,0 +1,6 @@
+extends: v2.yaml
+experiment: {name: unadapted_etap_time_voxel_initialization_only}
+tracker:
+  checkpoint: checkpoints/ETAP_v1_cvpr25.pth
+  input_domain: mixed_density_pretrained_initialization
+# Structural compatibility / initialization diagnostic only; fine-tune tracker_etap.yaml for actual voxel use.

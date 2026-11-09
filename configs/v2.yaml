@@ -1,0 +1,91 @@
+experiment:
+  name: timelens_fixed_bins_cross_proxy
+  seed: 0
+tracker:
+  backend: etap
+  checkpoint: runs/etap_voxel/tracker_weights.pth
+  allow_random_init: false
+  freeze: true
+  event_representation: voxel_bins
+  channels: 10
+  stride: 4
+  window_len: 8
+  iterations: 6
+  bins: 128
+  voxel_normalize: false
+  input_domain: time_voxel_finetuned
+sars:
+  close_kernel: 7
+  target_area_px: 900
+  compactness: 10
+  min_component_area: 20
+motion:
+  refinement_mode: query_cross_proxy
+  static_prior_mask_dilate: 14
+  alpha_prior:
+    tracked_clip:
+    - 0.05
+    - 0.95
+    static_prior: 0.9
+    unknown: 0.5
+  stop_gradient_proxy: true
+  cross_proxy_invalid_alpha: 0.3
+refiner:
+  checkpoint: checkpoints/movi_f_raft_patch_4_alpha.pth
+  allow_random_init: false
+  patch_size: 4
+  refine_alpha: true
+  num_iter: 10
+  corr_impl: all_pairs
+  max_all_pairs_mb: 2048
+  corr_chunk: 256
+  corr_checkpoint: true
+  flow_downsample: area
+fusion:
+  gamma1: 0.01
+  gamma2: 0.5
+  coverage_eps: 0.001
+  visibility_weighted_reverse: false
+  use_visibility_weight: true
+  use_time_weight: false
+  unknown_weight_penalty: 0.0
+synthesis:
+  enabled: true
+  event_bins: 5
+  base_channels: 32
+  voxel_normalize: false
+teacher:
+  checkpoint: checkpoints/raft-things.pth
+  allow_random_init: false
+  iterations: 12
+data:
+  events:
+    polarity: zero_one
+    time_unit: us
+    coordinate_scale: 1.0
+    timestamp_mode: absolute
+training:
+  steps: 200000
+  batch_size: 1
+  crop_hw:
+  - 256
+  - 256
+  hflip_probability: 0.5
+  vflip_probability: 0.0
+  lr: 0.0001
+  min_lr: 1.0e-06
+  reconstruction_weight: 1.0
+  flow_weight_target: 0.8
+  flow_warmup_steps: 0
+  flow_ramp_steps: 0
+  consistency_mode: predicted_stop_gradient
+  consistency_sources:
+  - 0
+  - 1
+  teacher_forward_backward: false
+  target_pair_gap_frames: 2
+  amp: false
+  grad_clip: 1.0
+  log_every: 10
+  save_every: 1000
+  diagnostics_every: 1000
